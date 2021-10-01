@@ -38,4 +38,7 @@ To add a sprinting potion, I could just use the potion I already made for jumpin
 At the end of the game, there is the gold bar, which will make a text that says "Congratulations" visible. To do this, the player has a "LevelCompleted" variable which is set to true when the player touches the gold bar, the text checks this variable and makes itself visible when the variable is true.
 
 ## Commit - feature: add background mountains & feature: finish maze & feature: build castle & feature: add more rope traps
-These were just some finishing touches.
+These were just some finishing touches. 
+
+## Other commits
+Commits after these are also just finishing touches.
