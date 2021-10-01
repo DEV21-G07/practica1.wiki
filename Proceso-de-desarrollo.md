@@ -1,4 +1,4 @@
-Here, the commits will be discussed chronologically and by the name of the commit.
+Here, the commits will be discussed chronologically and by the name of the commit. The commits start on wednesday, as I was having to wait on the "cuenta de laboratorio" which I got really late, and was then having some trouble with the computers at university. In the end I finally got to start working on wednesday, most of the work was evenly divided over the 3 days - with friday most of the documentation and finishing touches.
  
 ## Commit - feature: river to jump over
 This was the start of the project, here I was doubting wether to use the landscape tool which I didn't really know, or to just use static meshes. In the end, the landscape tool seemed like the right way to make a realistic looking river and even add some mountains. The water could then just be a plane with the texture of a lake or the ocean.
